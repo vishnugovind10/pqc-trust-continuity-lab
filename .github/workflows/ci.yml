@@ -16,4 +16,5 @@ jobs:
       - run: python -m pip install -e '.[dev]'
       - run: pytest -q
       - run: pqc-trust-lab scenarios list
+      - run: pqc-trust-lab run --suite core --out /tmp/pqc-lab-core-results
       - run: pqc-trust-lab run --scenario trust-anchor-rollover --out /tmp/pqc-lab-results
