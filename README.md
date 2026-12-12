@@ -30,7 +30,7 @@ Results are paired JSON and HTML evidence files under `pqc-trust-results/`; pass
 - Separate mathematical signature result, historical evidence sufficiency and current-trust result.
 - Seven CLI scenarios and JSON/HTML evidence output.
 
-See [implementation status](docs/IMPLEMENTATION_STATUS.md), [upstream assessment](docs/research/UPSTREAM_ASSESSMENT.md), [existing work map](EXISTING_WORK_MAP.md), and [threat model](docs/THREAT_MODEL.md).
+See [implementation status](docs/IMPLEMENTATION_STATUS.md), [upstream assessment](docs/research/UPSTREAM_ASSESSMENT.md), [existing work map](EXISTING_WORK_MAP.md), [threat model](docs/THREAT_MODEL.md), and [publication verification](docs/PUBLICATION_VERIFICATION.md).
 
 ## Execution modes and limitations
 
